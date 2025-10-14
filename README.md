@@ -33,8 +33,7 @@ A comprehensive AI-powered career guidance system that predicts job roles based 
 
 1. **Clone the repository**
 ```bash
-git clone <repository-url>
-cd Running_code
+git clone https://github.com/meghapatil07/Job_Prediction_And_Learning_Recommendation_System/tree/main cd Running_code
 ```
 
 2. **Install dependencies**
@@ -178,10 +177,6 @@ The system can predict and generate roadmaps for various roles including:
 - Test thoroughly before submitting pull requests
 - Update documentation for new features
 
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
 ## 🙏 Acknowledgments
 
 - **OpenAI**: For providing GPT-4 API for intelligent content generation
@@ -200,5 +195,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 5. **Build Portfolio**: Use the project ideas to create impressive portfolios
 6. **Network**: Use the community resources mentioned in roadmaps
 7. **Stay Updated**: Check back for new features and updated content
+
 
 **Ready to transform your career journey? 🚀** 
