@@ -184,17 +184,4 @@ The system can predict and generate roadmaps for various roles including:
 - **Scikit-learn**: For machine learning capabilities
 - **Career Data**: Based on comprehensive career progression research
 
----
 
-## 💡 Pro Tips
-
-1. **Be Honest**: Provide accurate information for better predictions
-2. **Try Variations**: Test different input combinations to explore options
-3. **Use Downloads**: Save generated roadmaps for offline reference
-4. **Follow Phases**: Start with foundation skills before advancing
-5. **Build Portfolio**: Use the project ideas to create impressive portfolios
-6. **Network**: Use the community resources mentioned in roadmaps
-7. **Stay Updated**: Check back for new features and updated content
-
-
-**Ready to transform your career journey? 🚀** 
